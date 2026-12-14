@@ -1093,7 +1093,7 @@
             "Trang phục thường dùng theo mùa.",
             "Lễ phục thu đông.",
             "Lễ phục CAND theo mùa.",
-            2,
+            1,
             "doi_ngu"
         ],
         [
@@ -1101,7 +1101,7 @@
             "Mặc lễ phục thu đông CAND, đội mũ kê pi.",
             "Mặc trang phục thường dùng theo mùa, đội mũ kê pi.",
             "Mặc lễ phục CAND theo mùa, đội mũ kê pi.",
-            1,
+            0,
             "doi_ngu"
         ],
         [
